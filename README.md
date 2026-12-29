@@ -1,26 +1,24 @@
-### Hi there 👋, My name is Mohammad Tanvir
-#### I am a python web scraper and data analyst
-![I am a developer as well as a SEO](https://github.com/seotanvirbd/seotanvirbd/blob/main/github_banner.png)
-👉tanvirafra1@gmail.com<br>
-**My services and what I do and did:**<br>
+### Hi, I'm Mohammad Tanvir 👋
 
-👉 Python Web Scraper , Scraping using API, Image scraping<br>
-👉 Python bot, Python Automation and Python GUI Apps<br>
-👉 Data cleaning , Data analysis , Sentiment analysis and NLP<br>
-👉 Excels, SQL, Python , Pandas<br>
-👉 Twitter , Linkedin , Youtube , Facebook , Instagram scraper<br>
-👉 Booking.com, Udemy, Amazon.com scraping<br>
-👉 A couple of university websites scraping<br>
+#### Python developer: web scraping and AI automation
 
-- 🔭 I’m currently working on python and data analysis 
-- 🌱 I’m currently learning Java script 
-- 👯 I’m looking to collaborate on github 
-- 📫 How to reach me: follow my social media 
-- ⚡ Fun fact: I am funny 
+I build web scrapers, AI assistants and automations that collect data and remove manual work.
 
+**What I build**
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/devtanvirbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/seotanvirbd/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/seotanvirbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/seotanvirbd/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/seotanvirbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://linktr.ee/seotanvirbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/telegram.svg' alt='telegram' height='40'>](https://t.me/tanv21)  
+- **Web scraping:** product data, job listings, business directories and Google Maps
+- **Lead generation:** business lists, cleaned and checked
+- **AI automation:** n8n workflows, AI agents and chatbots that answer from your documents
+- **Chrome extensions:** page automation and AI writing tools
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=devtanvirbd&show_icons=true)  
+**Projects to look at**
 
-![Profile views](https://gpvc.arturio.dev/devtanvirbd)  
+- [Google Maps lead scraper](https://github.com/seotanvirbd/google-maps-scraper-email-extractor): business leads with emails, exported to Excel
+- [AI customer support email agent](https://github.com/seotanvirbd/AI-Customer-Support-Email-Agent): Pydantic AI, FastAPI and RAG
+- [Instagram Reel scraper](https://github.com/seotanvirbd/Instagram-Reel-Scraper): public Reel data without a browser
+- [Indeed job scraper](https://github.com/seotanvirbd/indeed_fastapi_reactjs_scraper_app): full-stack app with FastAPI and React
+- [Web scraper Chrome extension](https://github.com/seotanvirbd/web_scraper_chrome_extension): point-and-click data extraction
+
+**Tools:** Python, Playwright, Selenium, Scrapy, n8n, LangChain, LangGraph, FastAPI, PostgreSQL, JavaScript
+
+**Work with me:** [Upwork](https://www.upwork.com/freelancers/~010fc1db7bfe386976) (100% Job Success, 5.0 rating) · [LinkedIn](https://www.linkedin.com/in/seotanvirbd) · [Website](https://seotanvirbd.com/) · tanvirafra1@gmail.com
